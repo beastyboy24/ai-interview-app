@@ -1,0 +1,15 @@
+/* src/App.css */
+body { font-family: 'Arial', sans-serif; background-color: #f8f9fa; }
+.chat-bubble { background-color: #e9ecef; border-radius: 15px; padding: 10px; margin: 10px 0; }
+.user-bubble { background-color: #007bff; color: white; text-align: right; }
+.typing { animation: typing 1s steps(40, end); overflow: hidden; white-space: nowrap; }
+@keyframes typing { from { width: 0; } to { width: 100%; } }
+.confidence-meter { width: 100px; height: 100px; border-radius: 50%; border: 5px solid #28a745; animation: pulse 2s infinite; }
+@keyframes pulse { 0% { transform: scale(1); } 50% { transform: scale(1.05); } 100% { transform: scale(1); } }
+.progress-wheel { width: 50px; height: 50px; border-radius: 50%; background: conic-gradient(#28a745 var(--progress), #e9ecef 0); }
+
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
